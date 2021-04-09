@@ -11,7 +11,7 @@ To address `1`, we record changes in a readable format, `toml`, and track change
 * function names
 * struct data
 
-We will refer to the above as **sync-objects** from now on. 
+We will refer to the above as **sync-objects** from now on. Each sync-object is tied to a function address; the exception being structs. Within each function, each variable is tied to a stack offset as is the comments tied to a function offset address. In this way, we can easily call decompiler specific api to update the high-level constructs described through sync-objects. We call specific apis in each decompiler through [plugins](#plugins).
 
 To make things non-obtrusive, we implement `2` through git. The idea here is you only sync changes to the above sync-objects if you want them from other users. Things are not automatic unless you mark them for auto-syncing. In this way, you are never forced to have the changes other users may have made to their database unless you think it's good. 
 
@@ -25,3 +25,16 @@ Like git, the user trying to merge will need to identify which sync-objects they
 ## Auto Syncing [yet to be implemented]
 Auto syncing goes hand-in-hand with merging. Many users will want to auto-sync, or get the changes every so many seconds, from a specific user. To deal with this, we will sync over the data from the specified user every 30 seconds *until* the first local change to the auto-sync set function. After the first local edit, auto-syncing will be turned off until a merge is done and the auto-syncing is re-toggled. 
 
+## Plugins
+To fully accomplish `1`, we need to implement specific syncing updates and UI through decompiler plugins. Currently we support:
+* angr-management
+* IDA Pro
+* Binary Ninja
+
+But we would also love to support `Ghidra`. For a plugin to be successful it needs to give the user:
+1. access to selecting function addresses through UI
+2. api to update stack variable names and types
+3. api to update comments in functions
+4. api to update function names
+
+See the [binsync/plugins](https://github.com/angr/binsync/tree/master/plugins) folder to get a better idea of how these are implemented. 
