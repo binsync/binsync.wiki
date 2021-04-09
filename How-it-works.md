@@ -1,4 +1,4 @@
-# Usage & Workflow 
+# How it works
 ## Background
 binsync's purpose is based around two fundamental ideas:
 1. Databases produced by decompilers should be shareable across all decompilers for shared reversing
