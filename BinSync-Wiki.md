@@ -1,4 +1,3 @@
-# binsync Wiki
 Welcome to the binsync wiki!
 
 To understand binsync, first start by reading the brief [how-it-works](https://github.com/angr/binsync/wiki/How-it-works) wiki page to get a general understanding of the concepts of binsync.
