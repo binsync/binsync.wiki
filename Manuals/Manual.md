@@ -35,7 +35,7 @@ BinSync is smart enough to not ask you to push specific functions. BinSync will 
 The `Info Panel` is the singular place where you will get information about the BinSync database and the actions you can perform on your local database. 
 
 On the bottom of the `Info Panel`, there is text on the right and left.
-![[text|images/manual1.png]]
+![[|manual1.png]]
 
 The text on the left is your current Context, which we will explain in the [Context](#context) Tab section. 
 
