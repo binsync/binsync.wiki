@@ -56,7 +56,7 @@ The table shows users who have made a change to the function you are currently l
 ### Functions
 The Functions tab is likely the tab you will look at first when you open a new BinSync project that others have worked on. The table shows you _all_ the functions in the Binary that have been modified by at least one person. You can look at this to see what the group has started reversing. 
 
-![](../images/manual2.png)
+![](manual2.png)
 
 Right-clicking on row give you the ability to do two thins:
 1. Sync from the currently displayed user (the last person to change it) for that specific function
@@ -65,14 +65,14 @@ Right-clicking on row give you the ability to do two thins:
 ### Globals
 The Globals tab shows things that can't be associated to a function. This includes Structs, Global Variables, Enums. 
 
-![](../images/manual3.png)
+![](manual3.png)
 
 Similarly to the Functions tab, you can sync either from the displayed person or some other person that has made a change in the past.
 
 ### Activity
 The Activity tab shows you people who are assumed to be actively reversing the Binary right now. This will show you a table of any user that has made a change in the last 2 hours to something in their binary. 
 
-![](../images/manual4.png)
+![](manual4.png)
 
 Like all other tabs, you can sync either from the displayed person and artifact or from some other person.
 
